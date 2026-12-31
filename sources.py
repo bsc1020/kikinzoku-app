@@ -44,8 +44,11 @@ def parse_nanboya(pages):
     return out
 
 
-# --- 買取大吉 -------------------------------------------------------------
+# --- 買取大吉（現在は不使用） ---------------------------------------------
 # 純度ごとのページに「◯◯金相場」の大きな数字がある。point1 がその純度の価格。
+# パーサ自体は生きている。日本のIPからなら今も200で取れる。
+# GitHub Actions（海外のデータセンター）からだと403になるため SOURCES から外した。
+# 詳しい経緯は EXCLUDED の該当エントリを参照。
 
 _DAIKICHI = re.compile(r'p-gold-market-content-point1">([\d,]+)\s*<span>円/g')
 
@@ -317,20 +320,23 @@ def parse_shichifukujin(pages):
     return out
 
 
-SOURCES = [
-    {
-        "id": "daikichi",
-        "name": "買取大吉",
-        "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
-        # 大吉は「純」の側のページが無い（プラチナはPt900/Pt850、銀はSv925のみ）。
-        "pages": {
-            "k24": "https://www.kaitori-daikichi.jp/list/gold/k24/",
-            "k18": "https://www.kaitori-daikichi.jp/list/gold/k18/",
-            "pt900": "https://www.kaitori-daikichi.jp/list/gold/platinum/",
-            "sv925": "https://www.kaitori-daikichi.jp/list/gold/silver/",
-        },
-        "parse": parse_daikichi,
+# 買取大吉の定義。取得できるようになったら SOURCES の先頭に戻すだけでよい。
+_DAIKICHI_ENTRY = {
+    "id": "daikichi",
+    "name": "買取大吉",
+    "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
+    # 大吉は「純」の側のページが無い（プラチナはPt900/Pt850、銀はSv925のみ）。
+    "pages": {
+        "k24": "https://www.kaitori-daikichi.jp/list/gold/k24/",
+        "k18": "https://www.kaitori-daikichi.jp/list/gold/k18/",
+        "pt900": "https://www.kaitori-daikichi.jp/list/gold/platinum/",
+        "sv925": "https://www.kaitori-daikichi.jp/list/gold/silver/",
     },
+    "parse": parse_daikichi,
+}
+
+# 買取大吉はここから外してある（上の _DAIKICHI_ENTRY 参照）。
+SOURCES = [
     {
         "id": "otakaraya",
         "name": "おたからや",
@@ -437,6 +443,15 @@ _TANAKA_ENTRY = [
 
 # 取得対象外（理由つきで残す。載せない社があることは画面にも出す）
 EXCLUDED = [
+    {
+        "name": "買取大吉",
+        "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
+        "reason": (
+            "日本のIPからは200で取れるが、GitHub Actions（海外のデータセンター）からは"
+            "403を返す。海外IPまたはクラウドからのアクセスを遮断していると見られる。"
+            "収集はActions上で回す構成なので、継続して取得する手段がない"
+        ),
+    },
     {
         "name": "エコリング",
         "site": "https://www.eco-ring.com/categories/gold",

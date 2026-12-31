@@ -1,13 +1,6 @@
 {
-  "fetched_at": "2026-12-31T22:34:17+09:00",
+  "fetched_at": "2026-12-31T22:42:06+09:00",
   "sources": [
-    {
-      "id": "daikichi",
-      "name": "買取大吉",
-      "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
-      "purities": {},
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
     {
       "id": "otakaraya",
       "name": "おたからや",
@@ -239,6 +232,11 @@
   ],
   "references": [],
   "excluded": [
+    {
+      "name": "買取大吉",
+      "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
+      "reason": "日本のIPからは200で取れるが、GitHub Actions（海外のデータセンター）からは403を返す。海外IPまたはクラウドからのアクセスを遮断していると見られる。収集はActions上で回す構成なので、継続して取得する手段がない"
+    },
     {
       "name": "エコリング",
       "site": "https://www.eco-ring.com/categories/gold",

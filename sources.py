@@ -16,7 +16,7 @@ PURITIES = ("k24", "k18", "pt1000", "pt900", "sv1000", "sv925")
 # 名乗る以上、相手がこちらに連絡できる先を示す必要がある。
 # 行き先は support.html。「サイト運営者の方へ」の節に取得頻度と停止依頼の窓口を書いてある。
 # Pagesを立てたら下の1行を実際のURLに差し替えること（末尾は /support.html）。
-CONTACT_URL = "https://example.github.io/kikinzoku-souba/support.html"  # TODO: 公開後に差し替え
+CONTACT_URL = "https://bsc1020.github.io/kikinzoku-app/support.html"
 UA = "KikinzokuSoubaBot/0.1 (+%s)" % CONTACT_URL
 
 

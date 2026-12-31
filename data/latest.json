@@ -1,32 +1,12 @@
 {
-  "fetched_at": "2026-12-31T21:59:47+09:00",
+  "fetched_at": "2026-12-31T22:34:17+09:00",
   "sources": [
     {
       "id": "daikichi",
       "name": "買取大吉",
       "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
-      "purities": {
-        "k24": {
-          "price": 20576,
-          "diff": null,
-          "date": null
-        },
-        "k18": {
-          "price": 15434,
-          "diff": null,
-          "date": null
-        },
-        "pt900": {
-          "price": 7174,
-          "diff": null,
-          "date": null
-        },
-        "sv925": {
-          "price": 204,
-          "diff": null,
-          "date": null
-        }
-      }
+      "purities": {},
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "otakaraya",

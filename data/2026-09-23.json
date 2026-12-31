@@ -1,0 +1,261 @@
+{
+  "fetched_at": "2026-09-23T13:07:42+09:00",
+  "sources": [
+    {
+      "id": "nanboya",
+      "name": "なんぼや",
+      "site": "https://nanboya.com/gold-kaitori/",
+      "purities": {
+        "k24": {
+          "price": 23462,
+          "diff": 384,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17775,
+          "diff": 290,
+          "date": "2026-09-18"
+        },
+        "pt1000": {
+          "price": 9400,
+          "diff": 80,
+          "date": "2026-09-18"
+        },
+        "pt900": {
+          "price": 8708,
+          "diff": 76,
+          "date": "2026-09-18"
+        },
+        "sv1000": {
+          "price": 333,
+          "diff": 10,
+          "date": "2026-09-18"
+        },
+        "sv925": {
+          "price": 299,
+          "diff": 9,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "daikichi",
+      "name": "買取大吉",
+      "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
+      "purities": {
+        "k24": {
+          "price": 23788,
+          "diff": null,
+          "date": null
+        },
+        "k18": {
+          "price": 17840,
+          "diff": null,
+          "date": null
+        },
+        "pt900": {
+          "price": 9018,
+          "diff": null,
+          "date": null
+        },
+        "sv925": {
+          "price": 324,
+          "diff": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "id": "otakaraya",
+      "name": "おたからや",
+      "site": "https://www.otakaraya.jp/gold/souba/",
+      "purities": {
+        "k24": {
+          "price": 23788,
+          "diff": 419,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17840,
+          "diff": 314,
+          "date": "2026-09-18"
+        },
+        "pt1000": {
+          "price": 9732,
+          "diff": 356,
+          "date": "2026-09-18"
+        },
+        "pt900": {
+          "price": 9018,
+          "diff": 329,
+          "date": "2026-09-18"
+        },
+        "sv1000": {
+          "price": 351,
+          "diff": 14,
+          "date": "2026-09-18"
+        },
+        "sv925": {
+          "price": 324,
+          "diff": 13,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "manekiya",
+      "name": "まねきや",
+      "site": "https://manekiya.com/rate",
+      "purities": {
+        "k24": {
+          "price": 24053,
+          "diff": null,
+          "date": null
+        },
+        "k18": {
+          "price": 18161,
+          "diff": null,
+          "date": null
+        },
+        "pt1000": {
+          "price": 9732,
+          "diff": null,
+          "date": null
+        },
+        "pt900": {
+          "price": 9018,
+          "diff": null,
+          "date": null
+        },
+        "sv1000": {
+          "price": 351,
+          "diff": null,
+          "date": null
+        },
+        "sv925": {
+          "price": 324,
+          "diff": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "id": "brandrevalue",
+      "name": "ブラリバ",
+      "site": "https://brandrevalue.com/cat/gold/24k",
+      "purities": {
+        "k24": {
+          "price": 23035,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17585,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "pt1000": {
+          "price": 9282,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "pt900": {
+          "price": 8488,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "sv1000": {
+          "price": 333,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "sv925": {
+          "price": 299,
+          "diff": null,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "buysell",
+      "name": "バイセル",
+      "site": "https://kaitori-buysell-one.com/gold/",
+      "purities": {
+        "k24": {
+          "price": 23462,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17774,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "pt1000": {
+          "price": 9397,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "pt900": {
+          "price": 8708,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "sv1000": {
+          "price": 333,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "sv925": {
+          "price": 299,
+          "diff": null,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "shichifukujin",
+      "name": "七福神",
+      "site": "https://kikinzokukaitori.jp/gold/",
+      "purities": {
+        "k24": {
+          "price": 23145,
+          "diff": null,
+          "date": null
+        },
+        "k18": {
+          "price": 17660,
+          "diff": null,
+          "date": null
+        },
+        "pt1000": {
+          "price": 9320,
+          "diff": null,
+          "date": null
+        },
+        "pt900": {
+          "price": 9037,
+          "diff": null,
+          "date": null
+        },
+        "sv1000": {
+          "price": 252,
+          "diff": null,
+          "date": null
+        },
+        "sv925": {
+          "price": 223,
+          "diff": null,
+          "date": null
+        }
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "name": "コメ兵",
+      "site": "https://komehyo.jp/kaitori/gold/",
+      "reason": "日次更新の相場（金・プラチナ・銀）を出しているが、WAFが自動アクセスを遮断しており取得できない。また純度別の内訳が無く「金（ゴールド）相場」1本のみ"
+    }
+  ]
+}

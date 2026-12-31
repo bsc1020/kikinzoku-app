@@ -1,0 +1,52 @@
+name: 相場を更新
+
+on:
+  schedule:
+    # 各社の更新は 9:30〜10:00 JST なので、少し待って 10:30 JST に取りに行く。
+    # cron は UTC 指定（01:30 UTC = 10:30 JST）。土日は各社が更新しないので平日のみ。
+    # なお GitHub の cron は混雑時に数十分ずれることがある（遅れる分には問題ない）。
+    - cron: "30 1 * * 1-5"
+  workflow_dispatch: # 手動でも流せるようにしておく
+
+permissions:
+  contents: write # data/ と生成したHTMLをコミットするため
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 追加ライブラリは使っていないので pip install は不要
+      - name: 各社から取得
+        run: python3 scrape.py
+
+      - name: HTMLを生成
+        run: python3 render.py
+
+      # 1社こけた日でも、残りのデータは保存・公開する。
+      # 失敗の通知は次のステップに任せる。
+      - name: 変更をコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.html artifact.html
+          if git diff --cached --quiet; then
+            echo "価格に変更なし（休業日などでは据え置きになる）"
+          else
+            git commit -m "相場更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
+            git push
+          fi
+
+      # 取得できなかった社があればここで落として、GitHubから通知を飛ばす。
+      # HTMLの構造変更はいつか必ず起きるので、黙って壊れたままにしないための保険。
+      - name: 取得に失敗した社がないか確認
+        run: python3 scrape.py --check

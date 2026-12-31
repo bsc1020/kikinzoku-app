@@ -1,0 +1,124 @@
+{
+  "fetched_at": "2026-09-22T18:31:24+09:00",
+  "sources": [
+    {
+      "id": "nanboya",
+      "name": "なんぼや",
+      "site": "https://nanboya.com/gold-kaitori/",
+      "purities": {
+        "k24": {
+          "price": 23462,
+          "diff": 384,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17775,
+          "diff": 290,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "daikichi",
+      "name": "買取大吉",
+      "site": "https://www.kaitori-daikichi.jp/list/gold/souba/",
+      "purities": {
+        "k24": {
+          "price": 23788,
+          "diff": null,
+          "date": null
+        },
+        "k18": {
+          "price": 17840,
+          "diff": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "id": "otakaraya",
+      "name": "おたからや",
+      "site": "https://www.otakaraya.jp/gold/souba/",
+      "purities": {
+        "k24": {
+          "price": 23788,
+          "diff": 419,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17840,
+          "diff": 314,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "manekiya",
+      "name": "まねきや",
+      "site": "https://manekiya.com/rate",
+      "purities": {
+        "k24": {
+          "price": 24053,
+          "diff": null,
+          "date": null
+        },
+        "k18": {
+          "price": 18161,
+          "diff": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "id": "brandrevalue",
+      "name": "ブラリバ",
+      "site": "https://brandrevalue.com/cat/gold/24k",
+      "purities": {
+        "k24": {
+          "price": 23035,
+          "diff": null,
+          "date": "2026-09-18"
+        },
+        "k18": {
+          "price": 17585,
+          "diff": null,
+          "date": "2026-09-18"
+        }
+      }
+    },
+    {
+      "id": "shichifukujin",
+      "name": "七福神",
+      "site": "https://kikinzokukaitori.jp/gold/",
+      "purities": {
+        "k24": {
+          "price": 23061,
+          "diff": null,
+          "date": null
+        },
+        "k18": {
+          "price": 17597,
+          "diff": null,
+          "date": null
+        }
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "name": "バイセル",
+      "site": "https://buysell-kaitori.com/gold/",
+      "reason": "1gあたりの日次買取価格を公開しているページが見当たらない（買取実績のみ）"
+    },
+    {
+      "name": "コメ兵",
+      "site": "https://komehyo.jp/",
+      "reason": "買取ページ配下がbotに403を返す。金相場の日次公開ページも無し"
+    },
+    {
+      "name": "ザ・ゴールド",
+      "site": "https://www.the-gold.jp/item/metal/gold.html",
+      "reason": "純度別の相場表はあるがK24が12,610円のまま。日次更新されていない"
+    }
+  ]
+}
